@@ -4,12 +4,6 @@
 ![](https://github.com/cosminlupas/M5UF3-EAF2/blob/master/1.png)
 ### Papyrus 
 
-# Cada encàrrec està format per varies linies de encàrrecs 
-### Visual Paradigm
-1 client pot fer 1 o mes d'un encàrrec i cada encàrrec pertany a una persona 
-![](https://github.com/cosminlupas/M5UF3-EAF2/blob/master/1.png)
-### Papyrus 
-
 # Cada encàrrec està format per varies linies de encàrrecs, cada una de les quals se refereix a un sol producte  
 ### Visual Paradigm
 ![](https://github.com/cosminlupas/M5UF3-EAF2/blob/master/.png)
