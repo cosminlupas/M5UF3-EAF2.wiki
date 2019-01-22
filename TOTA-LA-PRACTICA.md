@@ -25,5 +25,5 @@ Els clients estan formats per els clients personals i els corporatius i 1 client
 ![](https://github.com/cosminlupas/M5UF3-EAF2/blob/master/9.png)
 
 
-#TOT EL EXERCICI EN VISUAL PARADIGM
+# TOT EL EXERCICI EN VISUAL PARADIGM
 ![](https://github.com/cosminlupas/M5UF3-EAF2/blob/master/Selecció_367.png)
