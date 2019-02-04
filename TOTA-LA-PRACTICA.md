@@ -29,3 +29,4 @@ Els clients estan formats per els clients personals i els corporatius i 1 client
 ![](https://github.com/cosminlupas/M5UF3-EAF2/blob/master/Selecció_367.png)
 
 # TOT EL EXERCICI EN PAPYRUS
+![](https://github.com/cosminlupas/M5UF3-EAF2/blob/master/10.png)
